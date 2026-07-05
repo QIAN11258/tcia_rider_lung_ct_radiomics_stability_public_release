@@ -7,7 +7,7 @@ authors:
     given-names: Jiatian
     orcid: "https://orcid.org/0009-0007-0791-9211"
 date-released: "2026-07-05"
-repository-code: "REPOSITORY_URL_TO_BE_ADDED"
+repository-code: "https://github.com/QIAN11258/tcia_rider_lung_ct_radiomics_stability_public_release"
 abstract: "Code and non-identifying derived outputs for a public TCIA RIDER-LUNG-CT CT radiomics reconstruction-setting stability analysis."
 keywords:
   - CT radiomics

@@ -19,6 +19,8 @@ This public release includes project-derived non-identifying outputs:
 - final figure PNG files in `outputs/figures/`
 - selected manuscript handoff notes in `manuscript_handoff/`
 
+Repository URL: https://github.com/QIAN11258/tcia_rider_lung_ct_radiomics_stability_public_release
+
 ## Main Reproducibility Files
 
 - `outputs/tables/radiomics_analysis_wide_public.csv`

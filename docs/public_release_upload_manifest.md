@@ -40,8 +40,8 @@ This manifest records the intended public-release scope for the Clinical Imaging
 
 ## Public Data Availability Wording
 
-The source CT images and DICOM SEG segmentations analyzed in this study are publicly available from TCIA RIDER-LUNG-CT and associated resources cited in References 1-4. Project-derived non-identifying analysis outputs and analysis code, including audit tables, radiomics feature tables, statistical-test outputs, figure-generation outputs, and manuscript-supporting audit logs, will be made publicly available in an open repository associated with this article. The final repository link will be added before publication.
+The source CT images and DICOM SEG segmentations analyzed in this study are publicly available from TCIA RIDER-LUNG-CT and associated resources cited in References 1-4. Project-derived non-identifying analysis outputs and analysis code, including audit tables, radiomics feature tables, statistical-test outputs, figure-generation outputs, and manuscript-supporting audit logs, are publicly available at https://github.com/QIAN11258/tcia_rider_lung_ct_radiomics_stability_public_release.
 
 ## Final Step Needed
 
-Create the public repository or archive record, upload the included files, and replace the manuscript placeholder with the final repository URL or DOI.
+Upload the included files to the public repository and use https://github.com/QIAN11258/tcia_rider_lung_ct_radiomics_stability_public_release in the manuscript Data Availability statement.
