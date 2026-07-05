@@ -1,0 +1,13 @@
+item,value
+Exact UID-matched CT-SEG pairs included,374.0
+Ambiguous CT-SEG pairs excluded,1.0
+Successful DICOM SEG conversions,373.0
+Failed DICOM SEG conversions,1.0
+Successful PyRadiomics extractions,373.0
+Failed PyRadiomics extractions,0.0
+Patients in analysis matrix,32.0
+Image-mask pairs in analysis matrix,373.0
+Original feature columns,107.0
+Patients with complete six-setting coverage,32.0
+Rows with reliable test/retest labels,12.0
+Rows without reliable test/retest labels,361.0

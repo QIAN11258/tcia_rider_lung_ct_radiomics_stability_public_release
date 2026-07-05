@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "TCIA RIDER-LUNG-CT radiomics stability analysis"
+message: "If you use this repository, please cite the associated manuscript and the TCIA RIDER-LUNG-CT source dataset."
+type: software
+authors:
+  - family-names: Qian
+    given-names: Jiatian
+    orcid: "https://orcid.org/0009-0007-0791-9211"
+date-released: "2026-07-05"
+repository-code: "https://github.com/QIAN11258/tcia_rider_lung_ct_radiomics_stability_public_release"
+abstract: "Code and non-identifying derived outputs for a public TCIA RIDER-LUNG-CT CT radiomics reconstruction-setting stability analysis."
+keywords:
+  - CT radiomics
+  - RIDER-LUNG-CT
+  - PyRadiomics
+  - reconstruction settings
+  - feature stability

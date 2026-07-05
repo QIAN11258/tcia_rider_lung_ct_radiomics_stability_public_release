@@ -1,0 +1,2 @@
+stage,pair_id,patient_id,status,error
+DICOM SEG conversion,full_0021,RIDER-1129164940,FAILED,SimpleITK ImageSeriesReader could not determine an ImageIO reader for one CT DICOM file.

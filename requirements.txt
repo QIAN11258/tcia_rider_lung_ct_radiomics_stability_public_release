@@ -1,0 +1,11 @@
+pydicom==2.4.4
+SimpleITK==2.5.5
+numpy==1.26.4
+pandas==2.2.3
+pyradiomics==3.0.1
+PyWavelets==1.6.0
+highdicom==0.22.0
+pydicom-seg==0.4.1
+tcia-utils==3.3.4
+scipy==1.13.1
+matplotlib>=3.8

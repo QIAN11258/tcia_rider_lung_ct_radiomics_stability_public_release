@@ -1,0 +1,108 @@
+feature_name,feature_class,group_type,group_value,n_paired_subjects,icc,icc_model,icc_na_reason,cv_percent,cv_na_reason,spearman_rho,spearman_na_reason,ccc,ccc_na_reason,median_absolute_percent_difference,mapd_na_reason,stability_category
+original_firstorder_10Percentile,firstorder,overall,all_settings,6,0.8190413042,"two-way mixed-effects absolute agreement, single measure",,19.50649085,,0.9428571429,,0.7904341188,,4.157870168,,stable
+original_firstorder_90Percentile,firstorder,overall,all_settings,6,0.9992777306,"two-way mixed-effects absolute agreement, single measure",,62.22906344,,1.0,,0.9991334019,,0.0,,unstable
+original_firstorder_Energy,firstorder,overall,all_settings,6,0.9612790222,"two-way mixed-effects absolute agreement, single measure",,54.87846915,,0.8857142857,,0.9538918968,,16.45955341,,unstable
+original_firstorder_Entropy,firstorder,overall,all_settings,6,0.9534043059,"two-way mixed-effects absolute agreement, single measure",,6.494836529,,0.9428571429,,0.944601434,,1.666571082,,highly stable
+original_firstorder_InterquartileRange,firstorder,overall,all_settings,6,0.9399285872,"two-way mixed-effects absolute agreement, single measure",,25.75082366,,0.7714285714,,0.9287700811,,6.04064431,,unstable
+original_firstorder_Kurtosis,firstorder,overall,all_settings,6,0.9452951948,"two-way mixed-effects absolute agreement, single measure",,31.27475947,,0.9428571429,,0.9350646884,,11.50163678,,unstable
+original_firstorder_Maximum,firstorder,overall,all_settings,6,0.9866595099,"two-way mixed-effects absolute agreement, single measure",,71.15278465,,1.0,,0.9840340107,,8.609031635,,unstable
+original_firstorder_Mean,firstorder,overall,all_settings,6,0.9605247407,"two-way mixed-effects absolute agreement, single measure",,54.14203915,,1.0,,0.9530007504,,14.91648238,,unstable
+original_firstorder_MeanAbsoluteDeviation,firstorder,overall,all_settings,6,0.6755428268,"two-way mixed-effects absolute agreement, single measure",,12.17856984,,0.7714285714,,0.6343771814,,6.444774963,,unstable
+original_firstorder_Median,firstorder,overall,all_settings,6,0.9893568879,"two-way mixed-effects absolute agreement, single measure",,343.6570755,,0.9428571429,,0.9872553939,,18.76832845,,unstable
+original_firstorder_Minimum,firstorder,overall,all_settings,6,0.9602187082,"two-way mixed-effects absolute agreement, single measure",,14.63435873,,0.9411764706,,0.9526392641,,3.027390925,,stable
+original_firstorder_Range,firstorder,overall,all_settings,6,0.9811453273,"two-way mixed-effects absolute agreement, single measure",,23.80435527,,0.9428571429,,0.9774593919,,4.325886016,,unstable
+original_firstorder_RobustMeanAbsoluteDeviation,firstorder,overall,all_settings,6,0.8695218214,"two-way mixed-effects absolute agreement, single measure",,21.22127258,,0.7714285714,,0.8474081666,,4.957056976,,unstable
+original_firstorder_RootMeanSquared,firstorder,overall,all_settings,6,0.6787427348,"two-way mixed-effects absolute agreement, single measure",,12.95100515,,0.7714285714,,0.6377653823,,8.634165146,,unstable
+original_firstorder_Skewness,firstorder,overall,all_settings,6,0.9292852049,"two-way mixed-effects absolute agreement, single measure",,21.45596836,,0.8285714286,,0.9163256488,,5.118940051,,unstable
+original_firstorder_TotalEnergy,firstorder,overall,all_settings,6,0.6500144709,"two-way mixed-effects absolute agreement, single measure",,29.71257002,,0.7142857143,,0.6074918029,,19.92101531,,unstable
+original_firstorder_Uniformity,firstorder,overall,all_settings,6,0.9546494612,"two-way mixed-effects absolute agreement, single measure",,25.16560868,,0.9428571429,,0.9460685178,,3.760385228,,unstable
+original_firstorder_Variance,firstorder,overall,all_settings,6,0.5138621882,"two-way mixed-effects absolute agreement, single measure",,20.52582256,,0.02857142857,,0.4683278163,,14.96637488,,unstable
+original_glcm_Autocorrelation,glcm,overall,all_settings,6,0.9716712959,"two-way mixed-effects absolute agreement, single measure",,33.47385062,,1.0,,0.9661970737,,1.586291056,,unstable
+original_glcm_ClusterProminence,glcm,overall,all_settings,6,0.8631402406,"two-way mixed-effects absolute agreement, single measure",,58.69609363,,0.5428571429,,0.8401438632,,28.45426877,,unstable
+original_glcm_ClusterShade,glcm,overall,all_settings,6,0.7886685741,"two-way mixed-effects absolute agreement, single measure",,40.83431241,,0.5428571429,,0.756686257,,22.33587359,,unstable
+original_glcm_ClusterTendency,glcm,overall,all_settings,6,0.3199924976,"two-way mixed-effects absolute agreement, single measure",,17.84480905,,0.2,,0.2816831646,,12.62252298,,unstable
+original_glcm_Contrast,glcm,overall,all_settings,6,0.8970761153,"two-way mixed-effects absolute agreement, single measure",,36.18564602,,1.0,,0.8789824575,,7.35380854,,unstable
+original_glcm_Correlation,glcm,overall,all_settings,6,0.9116435923,"two-way mixed-effects absolute agreement, single measure",,29.10666463,,0.8285714286,,0.8958134211,,6.276730307,,unstable
+original_glcm_DifferenceAverage,glcm,overall,all_settings,6,0.9519244679,"two-way mixed-effects absolute agreement, single measure",,22.32979288,,0.8285714286,,0.9428587804,,4.581084975,,unstable
+original_glcm_DifferenceEntropy,glcm,overall,all_settings,6,0.9839292911,"two-way mixed-effects absolute agreement, single measure",,8.548264167,,0.9428571429,,0.980776935,,1.599459994,,highly stable
+original_glcm_DifferenceVariance,glcm,overall,all_settings,6,0.8846704535,"two-way mixed-effects absolute agreement, single measure",,31.65192671,,0.4857142857,,0.8647247899,,7.203753942,,unstable
+original_glcm_Id,glcm,overall,all_settings,6,0.9873713011,"two-way mixed-effects absolute agreement, single measure",,16.71852593,,0.9428571429,,0.984883741,,2.420752019,,stable
+original_glcm_Idm,glcm,overall,all_settings,6,0.9884407223,"two-way mixed-effects absolute agreement, single measure",,24.029492,,0.9428571429,,0.9861608608,,3.085482962,,unstable
+original_glcm_Idmn,glcm,overall,all_settings,6,0.9710066036,"two-way mixed-effects absolute agreement, single measure",,1.371910186,,0.9428571429,,0.9654085093,,0.2101622026,,highly stable
+original_glcm_Idn,glcm,overall,all_settings,6,0.9681477878,"two-way mixed-effects absolute agreement, single measure",,2.152537495,,0.9428571429,,0.9620192992,,0.432910757,,highly stable
+original_glcm_Imc1,glcm,overall,all_settings,6,0.9464677038,"two-way mixed-effects absolute agreement, single measure",,36.93401487,,0.9428571429,,0.9364417286,,7.299818083,,unstable
+original_glcm_Imc2,glcm,overall,all_settings,6,0.8288392294,"two-way mixed-effects absolute agreement, single measure",,9.74586572,,0.6,,0.8014053964,,3.867602822,,stable
+original_glcm_InverseVariance,glcm,overall,all_settings,6,0.9902990916,"two-way mixed-effects absolute agreement, single measure",,15.43279689,,1.0,,0.988381452,,1.596782539,,stable
+original_glcm_JointAverage,glcm,overall,all_settings,6,0.9733351737,"two-way mixed-effects absolute agreement, single measure",,17.95942304,,1.0,,0.9681719463,,0.5455403252,,stable
+original_glcm_JointEnergy,glcm,overall,all_settings,6,0.9690291625,"two-way mixed-effects absolute agreement, single measure",,64.69563138,,1.0,,0.9630637841,,7.849463657,,unstable
+original_glcm_JointEntropy,glcm,overall,all_settings,6,0.9792448934,"two-way mixed-effects absolute agreement, single measure",,9.750007524,,0.9428571429,,0.9751968306,,0.8044074011,,highly stable
+original_glcm_MCC,glcm,overall,all_settings,6,0.9108745297,"two-way mixed-effects absolute agreement, single measure",,16.03267202,,0.8857142857,,0.8949224528,,2.244038193,,stable
+original_glcm_MaximumProbability,glcm,overall,all_settings,6,0.9890275334,"two-way mixed-effects absolute agreement, single measure",,66.76337438,,1.0,,0.9868618716,,9.194471598,,unstable
+original_glcm_SumAverage,glcm,overall,all_settings,6,0.9733351737,"two-way mixed-effects absolute agreement, single measure",,17.95942304,,1.0,,0.9681719463,,0.5455403252,,stable
+original_glcm_SumEntropy,glcm,overall,all_settings,6,0.8993524956,"two-way mixed-effects absolute agreement, single measure",,4.880121148,,0.8285714286,,0.8816062028,,1.316713563,,stable
+original_glcm_SumSquares,glcm,overall,all_settings,6,0.6304568124,"two-way mixed-effects absolute agreement, single measure",,21.4102571,,0.6,,0.5870674566,,11.61700026,,unstable
+original_gldm_DependenceEntropy,gldm,overall,all_settings,6,0.1296118228,"two-way mixed-effects absolute agreement, single measure",,0.9694935776,,0.2571428571,,0.1103945931,,0.5907048228,,unstable
+original_gldm_DependenceNonUniformity,gldm,overall,all_settings,6,0.9984564204,"two-way mixed-effects absolute agreement, single measure",,82.22029446,,1.0,,0.9981482762,,6.726750957,,unstable
+original_gldm_DependenceNonUniformityNormalized,gldm,overall,all_settings,6,0.9951032381,"two-way mixed-effects absolute agreement, single measure",,27.39055934,,1.0,,0.9941296349,,2.869277903,,unstable
+original_gldm_DependenceVariance,gldm,overall,all_settings,6,0.9913474441,"two-way mixed-effects absolute agreement, single measure",,75.32708143,,1.0,,0.9896348699,,7.380748102,,unstable
+original_gldm_GrayLevelNonUniformity,gldm,overall,all_settings,6,0.986211382,"two-way mixed-effects absolute agreement, single measure",,55.62160048,,1.0,,0.9834991632,,2.068427257,,unstable
+original_gldm_GrayLevelVariance,gldm,overall,all_settings,6,0.5098487215,"two-way mixed-effects absolute agreement, single measure",,20.49444624,,0.02857142857,,0.4643303031,,14.9396679,,unstable
+original_gldm_HighGrayLevelEmphasis,gldm,overall,all_settings,6,0.9746417671,"two-way mixed-effects absolute agreement, single measure",,34.60616915,,1.0,,0.9697236713,,2.513817161,,unstable
+original_gldm_LargeDependenceEmphasis,gldm,overall,all_settings,6,0.9863083976,"two-way mixed-effects absolute agreement, single measure",,65.69561028,,1.0,,0.9836149446,,7.338165396,,unstable
+original_gldm_LargeDependenceHighGrayLevelEmphasis,gldm,overall,all_settings,6,0.9596650026,"two-way mixed-effects absolute agreement, single measure",,60.39536233,,0.9428571429,,0.9519853374,,7.436660184,,unstable
+original_gldm_LargeDependenceLowGrayLevelEmphasis,gldm,overall,all_settings,6,0.9566606538,"two-way mixed-effects absolute agreement, single measure",,64.93798006,,1.0,,0.9484397024,,5.17024392,,unstable
+original_gldm_LowGrayLevelEmphasis,gldm,overall,all_settings,6,0.9238433323,"two-way mixed-effects absolute agreement, single measure",,54.49033285,,0.7142857143,,0.9099830765,,24.26965221,,unstable
+original_gldm_SmallDependenceEmphasis,gldm,overall,all_settings,6,0.9907545281,"two-way mixed-effects absolute agreement, single measure",,17.38500867,,0.9428571429,,0.9889259108,,2.176978245,,stable
+original_gldm_SmallDependenceHighGrayLevelEmphasis,gldm,overall,all_settings,6,0.9857118039,"two-way mixed-effects absolute agreement, single measure",,55.84483466,,1.0,,0.9829030217,,2.021570021,,unstable
+original_gldm_SmallDependenceLowGrayLevelEmphasis,gldm,overall,all_settings,6,0.8720860478,"two-way mixed-effects absolute agreement, single measure",,57.16428962,,0.6,,0.8503321779,,10.72379163,,unstable
+original_glrlm_GrayLevelNonUniformity,glrlm,overall,all_settings,6,0.9963716365,"two-way mixed-effects absolute agreement, single measure",,58.95361398,,1.0,,0.9956491212,,3.401355706,,unstable
+original_glrlm_GrayLevelNonUniformityNormalized,glrlm,overall,all_settings,6,0.9380208664,"two-way mixed-effects absolute agreement, single measure",,15.57091286,,0.9428571429,,0.9265356906,,2.594779899,,stable
+original_glrlm_GrayLevelVariance,glrlm,overall,all_settings,6,0.411430994,"two-way mixed-effects absolute agreement, single measure",,18.65120044,,0.02857142857,,0.3681004865,,14.34575805,,unstable
+original_glrlm_HighGrayLevelRunEmphasis,glrlm,overall,all_settings,6,0.9775163212,"two-way mixed-effects absolute agreement, single measure",,36.65296996,,0.9428571429,,0.9731403661,,2.52778323,,unstable
+original_glrlm_LongRunEmphasis,glrlm,overall,all_settings,6,0.9834519406,"two-way mixed-effects absolute agreement, single measure",,26.00035577,,0.9428571429,,0.9802078332,,2.072174571,,unstable
+original_glrlm_LongRunHighGrayLevelEmphasis,glrlm,overall,all_settings,6,0.8800207214,"two-way mixed-effects absolute agreement, single measure",,22.73341079,,0.8285714286,,0.8593987138,,4.404330834,,unstable
+original_glrlm_LongRunLowGrayLevelEmphasis,glrlm,overall,all_settings,6,0.9486040199,"two-way mixed-effects absolute agreement, single measure",,59.65433549,,0.9428571429,,0.9389523447,,18.94418165,,unstable
+original_glrlm_LowGrayLevelRunEmphasis,glrlm,overall,all_settings,6,0.9279628299,"two-way mixed-effects absolute agreement, single measure",,57.30672021,,0.6,,0.914783152,,26.43544268,,unstable
+original_glrlm_RunEntropy,glrlm,overall,all_settings,6,0.5139496903,"two-way mixed-effects absolute agreement, single measure",,1.427127827,,0.4857142857,,0.4684150357,,1.302151024,,unstable
+original_glrlm_RunLengthNonUniformity,glrlm,overall,all_settings,6,0.9982174593,"two-way mixed-effects absolute agreement, single measure",,70.00408946,,0.9428571429,,0.9978617134,,5.107700448,,unstable
+original_glrlm_RunLengthNonUniformityNormalized,glrlm,overall,all_settings,6,0.9888550341,"two-way mixed-effects absolute agreement, single measure",,8.141289956,,0.9428571429,,0.986655785,,0.8850732868,,highly stable
+original_glrlm_RunPercentage,glrlm,overall,all_settings,6,0.9879273637,"two-way mixed-effects absolute agreement, single measure",,6.667920474,,0.9428571429,,0.9855477318,,0.6744371055,,highly stable
+original_glrlm_RunVariance,glrlm,overall,all_settings,6,0.9823736145,"two-way mixed-effects absolute agreement, single measure",,72.14235324,,1.0,,0.9789226409,,7.224386487,,unstable
+original_glrlm_ShortRunEmphasis,glrlm,overall,all_settings,6,0.9885020374,"two-way mixed-effects absolute agreement, single measure",,3.629589446,,0.8857142857,,0.9862341008,,0.3514541722,,highly stable
+original_glrlm_ShortRunHighGrayLevelEmphasis,glrlm,overall,all_settings,6,0.9832914414,"two-way mixed-effects absolute agreement, single measure",,40.5493342,,0.9428571429,,0.9800165087,,2.497693265,,unstable
+original_glrlm_ShortRunLowGrayLevelEmphasis,glrlm,overall,all_settings,6,0.9255462749,"two-way mixed-effects absolute agreement, single measure",,57.79007529,,0.6,,0.9119664155,,27.58024427,,unstable
+original_glszm_GrayLevelNonUniformity,glszm,overall,all_settings,6,0.995606753,"two-way mixed-effects absolute agreement, single measure",,57.03845613,,1.0,,0.9947327317,,4.123765581,,unstable
+original_glszm_GrayLevelNonUniformityNormalized,glszm,overall,all_settings,6,0.8382498865,"two-way mixed-effects absolute agreement, single measure",,14.40445394,,0.6571428571,,0.8119822426,,3.080683033,,stable
+original_glszm_GrayLevelVariance,glszm,overall,all_settings,6,0.8539590906,"two-way mixed-effects absolute agreement, single measure",,33.35113304,,0.7714285714,,0.8297243509,,17.17620546,,unstable
+original_glszm_HighGrayLevelZoneEmphasis,glszm,overall,all_settings,6,0.9804752424,"two-way mixed-effects absolute agreement, single measure",,44.81851375,,0.9428571429,,0.9766614268,,3.135745032,,unstable
+original_glszm_LargeAreaEmphasis,glszm,overall,all_settings,6,0.9808811898,"two-way mixed-effects absolute agreement, single measure",,98.47017853,,0.9428571429,,0.9771448205,,6.809797292,,unstable
+original_glszm_LargeAreaHighGrayLevelEmphasis,glszm,overall,all_settings,6,0.9395843242,"two-way mixed-effects absolute agreement, single measure",,85.6096113,,1.0,,0.9283667434,,4.419160375,,unstable
+original_glszm_LargeAreaLowGrayLevelEmphasis,glszm,overall,all_settings,6,0.9986130292,"two-way mixed-effects absolute agreement, single measure",,107.8905735,,1.0,,0.9983360966,,7.104947411,,unstable
+original_glszm_LowGrayLevelZoneEmphasis,glszm,overall,all_settings,6,0.8171340021,"two-way mixed-effects absolute agreement, single measure",,55.54751585,,0.9428571429,,0.7883032307,,15.7565513,,unstable
+original_glszm_SizeZoneNonUniformity,glszm,overall,all_settings,6,0.996719454,"two-way mixed-effects absolute agreement, single measure",,70.02207494,,0.9428571429,,0.996065926,,4.936841752,,unstable
+original_glszm_SizeZoneNonUniformityNormalized,glszm,overall,all_settings,6,0.7902040906,"two-way mixed-effects absolute agreement, single measure",,6.50857403,,0.7714285714,,0.7583829619,,3.289795009,,stable
+original_glszm_SmallAreaEmphasis,glszm,overall,all_settings,6,0.7946772,"two-way mixed-effects absolute agreement, single measure",,3.241134153,,0.7714285714,,0.7633313346,,1.661689104,,stable
+original_glszm_SmallAreaHighGrayLevelEmphasis,glszm,overall,all_settings,6,0.976139314,"two-way mixed-effects absolute agreement, single measure",,48.08891918,,0.9428571429,,0.9715031676,,1.358556523,,unstable
+original_glszm_SmallAreaLowGrayLevelEmphasis,glszm,overall,all_settings,6,0.7007808773,"two-way mixed-effects absolute agreement, single measure",,54.38977673,,0.7142857143,,0.661211455,,11.86556249,,unstable
+original_glszm_ZoneEntropy,glszm,overall,all_settings,6,0.8782960631,"two-way mixed-effects absolute agreement, single measure",,3.134356775,,0.8285714286,,0.8574256477,,0.4325262731,,stable
+original_glszm_ZonePercentage,glszm,overall,all_settings,6,0.9953347662,"two-way mixed-effects absolute agreement, single measure",,16.94703676,,0.9428571429,,0.994406938,,1.406218556,,stable
+original_glszm_ZoneVariance,glszm,overall,all_settings,6,0.9808035644,"two-way mixed-effects absolute agreement, single measure",,98.92679474,,0.9428571429,,0.9770523798,,6.893498581,,unstable
+original_ngtdm_Busyness,ngtdm,overall,all_settings,6,0.9331414093,"two-way mixed-effects absolute agreement, single measure",,33.94317688,,0.9428571429,,0.9208283522,,10.1431886,,unstable
+original_ngtdm_Coarseness,ngtdm,overall,all_settings,6,0.954658508,"two-way mixed-effects absolute agreement, single measure",,40.46695296,,1.0,,0.9460791797,,7.131669589,,unstable
+original_ngtdm_Complexity,ngtdm,overall,all_settings,6,0.9765825045,"two-way mixed-effects absolute agreement, single measure",,54.86169426,,1.0,,0.9720300029,,13.01308428,,unstable
+original_ngtdm_Contrast,ngtdm,overall,all_settings,6,0.8957896647,"two-way mixed-effects absolute agreement, single measure",,73.10013743,,1.0,,0.8775007356,,9.457227638,,unstable
+original_ngtdm_Strength,ngtdm,overall,all_settings,6,0.8099198154,"two-way mixed-effects absolute agreement, single measure",,36.35746853,,0.7714285714,,0.7802575169,,10.78289128,,unstable
+original_shape_Elongation,shape,overall,all_settings,6,-0.3404436751,"two-way mixed-effects absolute agreement, single measure",,3.126015771,,-0.2571428571,,-0.2684699152,,2.949157808,,unstable
+original_shape_Flatness,shape,overall,all_settings,6,0.6755566724,"two-way mixed-effects absolute agreement, single measure",,4.66656174,,0.4285714286,,0.6343918329,,2.708530371,,unstable
+original_shape_LeastAxisLength,shape,overall,all_settings,6,0.3194560604,"two-way mixed-effects absolute agreement, single measure",,2.901161139,,-0.02857142857,,0.2811843934,,2.805348956,,unstable
+original_shape_MajorAxisLength,shape,overall,all_settings,6,0.3991099186,"two-way mixed-effects absolute agreement, single measure",,2.867761017,,0.5428571429,,0.3562915115,,1.631360164,,unstable
+original_shape_Maximum2DDiameterColumn,shape,overall,all_settings,6,0.04967230958,"two-way mixed-effects absolute agreement, single measure",,5.925781105,,-0.02857142857,,0.04173913788,,9.039358091,,unstable
+original_shape_Maximum2DDiameterRow,shape,overall,all_settings,6,0.9108293283,"two-way mixed-effects absolute agreement, single measure",,5.632989211,,1.0,,0.8948700948,,1.692221148,,highly stable
+original_shape_Maximum2DDiameterSlice,shape,overall,all_settings,6,-0.06477032507,"two-way mixed-effects absolute agreement, single measure",,5.43892978,,-0.8857142857,,-0.05339882765,,8.98724854,,unstable
+original_shape_Maximum3DDiameter,shape,overall,all_settings,6,0.5563166827,"two-way mixed-effects absolute agreement, single measure",,2.877096114,,0.5428571429,,0.5109745096,,2.026041355,,unstable
+original_shape_MeshVolume,shape,overall,all_settings,6,0.6125902618,"two-way mixed-effects absolute agreement, single measure",,3.212409856,,0.5428571429,,0.5685387705,,2.4485178,,unstable
+original_shape_MinorAxisLength,shape,overall,all_settings,6,0.2931257081,"two-way mixed-effects absolute agreement, single measure",,1.843912114,,0.1428571429,,0.2568180874,,1.953466449,,unstable
+original_shape_Sphericity,shape,overall,all_settings,6,-0.005266231608,"two-way mixed-effects absolute agreement, single measure",,3.177746742,,0.08571428571,,-0.004384677885,,2.659602065,,unstable
+original_shape_SurfaceArea,shape,overall,all_settings,6,-0.2939017961,"two-way mixed-effects absolute agreement, single measure",,3.451615543,,-0.08571428571,,-0.2334813964,,3.609304439,,unstable
+original_shape_SurfaceVolumeRatio,shape,overall,all_settings,6,0.2706234236,"two-way mixed-effects absolute agreement, single measure",,3.594010736,,-0.08571428571,,0.2361717894,,2.847827607,,unstable
+original_shape_VoxelVolume,shape,overall,all_settings,6,0.6456561184,"two-way mixed-effects absolute agreement, single measure",,3.382517255,,0.3714285714,,0.602927392,,2.513154986,,unstable
