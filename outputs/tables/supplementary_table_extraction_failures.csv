@@ -1,0 +1,3 @@
+stage,pair_id,patient_id,ct_series_uid,status,error
+DICOM_SEG_CONVERSION,full_0021,RIDER-1129164940,1.3.6.1.4.1.14519.5.2.1.138524593525471629125676436173485601450,FAILED,"RuntimeError: Exception thrown in SimpleITK ImageSeriesReader_Execute: /Users/ec2-user/actions-runner/_work/SimpleITK/SimpleITK/Code/IO/src/sitkImageReaderBase.cxx:99:
+sitk::ERROR: Unable to determine ImageIO reader for ""/Users/qian/Documents/写sci/tcia_rider_lung_ct_radiomics_stability/data_raw/RIDER-LUNG-CT/manifest-1719341001457/RIDER Lung CT/RIDER-1129164940/10-24-2006-NA-NA-40065/2.000000-NA-01450/1-080.dcm"""

@@ -1,0 +1,1 @@
+feature_name,feature_class,group_type,group_value,n_paired_subjects,icc,icc_model,icc_na_reason,cv_percent,cv_na_reason,spearman_rho,spearman_na_reason,ccc,ccc_na_reason,median_absolute_percent_difference,mapd_na_reason,stability_category,all_six_settings_evaluable,stable_in_all_six_settings

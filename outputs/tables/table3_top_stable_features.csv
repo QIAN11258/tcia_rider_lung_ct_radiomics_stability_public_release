@@ -1,0 +1,26 @@
+feature_name,feature_class,group_type,group_value,n_paired_subjects,icc,icc_model,icc_na_reason,cv_percent,cv_na_reason,spearman_rho,spearman_na_reason,ccc,ccc_na_reason,median_absolute_percent_difference,mapd_na_reason,stability_category
+original_glrlm_RunLengthNonUniformityNormalized,glrlm,overall,all_settings,6,0.9888550341,"two-way mixed-effects absolute agreement, single measure",,8.141289956,,0.9428571429,,0.986655785,,0.8850732868,,highly stable
+original_glrlm_ShortRunEmphasis,glrlm,overall,all_settings,6,0.9885020374,"two-way mixed-effects absolute agreement, single measure",,3.629589446,,0.8857142857,,0.9862341008,,0.3514541722,,highly stable
+original_glrlm_RunPercentage,glrlm,overall,all_settings,6,0.9879273637,"two-way mixed-effects absolute agreement, single measure",,6.667920474,,0.9428571429,,0.9855477318,,0.6744371055,,highly stable
+original_glcm_DifferenceEntropy,glcm,overall,all_settings,6,0.9839292911,"two-way mixed-effects absolute agreement, single measure",,8.548264167,,0.9428571429,,0.980776935,,1.599459994,,highly stable
+original_glcm_JointEntropy,glcm,overall,all_settings,6,0.9792448934,"two-way mixed-effects absolute agreement, single measure",,9.750007524,,0.9428571429,,0.9751968306,,0.8044074011,,highly stable
+original_glcm_Idmn,glcm,overall,all_settings,6,0.9710066036,"two-way mixed-effects absolute agreement, single measure",,1.371910186,,0.9428571429,,0.9654085093,,0.2101622026,,highly stable
+original_glcm_Idn,glcm,overall,all_settings,6,0.9681477878,"two-way mixed-effects absolute agreement, single measure",,2.152537495,,0.9428571429,,0.9620192992,,0.432910757,,highly stable
+original_firstorder_Entropy,firstorder,overall,all_settings,6,0.9534043059,"two-way mixed-effects absolute agreement, single measure",,6.494836529,,0.9428571429,,0.944601434,,1.666571082,,highly stable
+original_shape_Maximum2DDiameterRow,shape,overall,all_settings,6,0.9108293283,"two-way mixed-effects absolute agreement, single measure",,5.632989211,,1.0,,0.8948700948,,1.692221148,,highly stable
+original_glszm_ZonePercentage,glszm,overall,all_settings,6,0.9953347662,"two-way mixed-effects absolute agreement, single measure",,16.94703676,,0.9428571429,,0.994406938,,1.406218556,,stable
+original_gldm_SmallDependenceEmphasis,gldm,overall,all_settings,6,0.9907545281,"two-way mixed-effects absolute agreement, single measure",,17.38500867,,0.9428571429,,0.9889259108,,2.176978245,,stable
+original_glcm_InverseVariance,glcm,overall,all_settings,6,0.9902990916,"two-way mixed-effects absolute agreement, single measure",,15.43279689,,1.0,,0.988381452,,1.596782539,,stable
+original_glcm_Id,glcm,overall,all_settings,6,0.9873713011,"two-way mixed-effects absolute agreement, single measure",,16.71852593,,0.9428571429,,0.984883741,,2.420752019,,stable
+original_glcm_JointAverage,glcm,overall,all_settings,6,0.9733351737,"two-way mixed-effects absolute agreement, single measure",,17.95942304,,1.0,,0.9681719463,,0.5455403252,,stable
+original_glcm_SumAverage,glcm,overall,all_settings,6,0.9733351737,"two-way mixed-effects absolute agreement, single measure",,17.95942304,,1.0,,0.9681719463,,0.5455403252,,stable
+original_firstorder_Minimum,firstorder,overall,all_settings,6,0.9602187082,"two-way mixed-effects absolute agreement, single measure",,14.63435873,,0.9411764706,,0.9526392641,,3.027390925,,stable
+original_glrlm_GrayLevelNonUniformityNormalized,glrlm,overall,all_settings,6,0.9380208664,"two-way mixed-effects absolute agreement, single measure",,15.57091286,,0.9428571429,,0.9265356906,,2.594779899,,stable
+original_glcm_MCC,glcm,overall,all_settings,6,0.9108745297,"two-way mixed-effects absolute agreement, single measure",,16.03267202,,0.8857142857,,0.8949224528,,2.244038193,,stable
+original_glcm_SumEntropy,glcm,overall,all_settings,6,0.8993524956,"two-way mixed-effects absolute agreement, single measure",,4.880121148,,0.8285714286,,0.8816062028,,1.316713563,,stable
+original_glszm_ZoneEntropy,glszm,overall,all_settings,6,0.8782960631,"two-way mixed-effects absolute agreement, single measure",,3.134356775,,0.8285714286,,0.8574256477,,0.4325262731,,stable
+original_glszm_GrayLevelNonUniformityNormalized,glszm,overall,all_settings,6,0.8382498865,"two-way mixed-effects absolute agreement, single measure",,14.40445394,,0.6571428571,,0.8119822426,,3.080683033,,stable
+original_glcm_Imc2,glcm,overall,all_settings,6,0.8288392294,"two-way mixed-effects absolute agreement, single measure",,9.74586572,,0.6,,0.8014053964,,3.867602822,,stable
+original_firstorder_10Percentile,firstorder,overall,all_settings,6,0.8190413042,"two-way mixed-effects absolute agreement, single measure",,19.50649085,,0.9428571429,,0.7904341188,,4.157870168,,stable
+original_glszm_SmallAreaEmphasis,glszm,overall,all_settings,6,0.7946772,"two-way mixed-effects absolute agreement, single measure",,3.241134153,,0.7714285714,,0.7633313346,,1.661689104,,stable
+original_glszm_SizeZoneNonUniformityNormalized,glszm,overall,all_settings,6,0.7902040906,"two-way mixed-effects absolute agreement, single measure",,6.50857403,,0.7714285714,,0.7583829619,,3.289795009,,stable
