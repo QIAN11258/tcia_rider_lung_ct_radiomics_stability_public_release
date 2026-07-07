@@ -6,6 +6,21 @@ This repository contains code and non-identifying derived outputs for the manusc
 
 The project evaluates reconstruction setting-associated stability of original CT radiomics features in the public TCIA RIDER-LUNG-CT resource using audited CT-DICOM SEG matching, DICOM SEG conversion, PyRadiomics feature extraction, and feature stability analysis.
 
+## Auditable DICOM SEG-to-Radiomics Workflow Technical Note
+
+This repository also contains path-sanitized workflow audit tables for a Technical Note on converting public CT DICOM and DICOM SEG data into radiomics-ready image-mask pairs. These tables support review of the preprocessing path without redistributing TCIA source DICOM, DICOM SEG, NIfTI, mask, or local workspace files.
+
+Workflow public tables:
+
+- `outputs/tables/workflow_public/ct_series_metadata_public.csv`
+- `outputs/tables/workflow_public/seg_metadata_public.csv`
+- `outputs/tables/workflow_public/ct_seg_match_table_public.csv`
+- `outputs/tables/workflow_public/full_seg_conversion_status_public.csv`
+- `outputs/tables/workflow_public/full_pyradiomics_extraction_status_public.csv`
+- `outputs/tables/workflow_public/workflow_public_table_manifest.csv`
+
+The workflow Technical Note reports the local manifest as 81,483 total files, including 81,480 `.dcm` files. Local audit tables identified 81,105 CT DICOM files and 375 readable DICOM SEG files. CT-SEG matching identified 374 exact UID-matched pairs and 1 ambiguous pair; DICOM SEG conversion succeeded for 373 of 374 exact pairs; PyRadiomics extraction succeeded for all 373 converted pairs.
+
 ## Data Availability
 
 The source CT images and DICOM SEG segmentations are publicly available from TCIA RIDER-LUNG-CT and associated resources cited in the manuscript. This repository does not redistribute source DICOM, DICOM SEG, NIfTI, or mask files.
@@ -17,6 +32,7 @@ This public release includes project-derived non-identifying outputs:
 - manuscript result tables in `outputs/tables/`
 - public radiomics feature tables with local paths and DICOM series identifiers removed
 - final figure PNG files in `outputs/figures/`
+- path-sanitized workflow audit tables in `outputs/tables/workflow_public/`
 - selected manuscript handoff notes in `manuscript_handoff/`
 
 Repository URL: https://github.com/QIAN11258/tcia_rider_lung_ct_radiomics_stability_public_release
