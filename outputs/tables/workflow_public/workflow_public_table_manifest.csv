@@ -1,0 +1,8 @@
+public_table,row_count,column_count,source_table
+ct_series_metadata_public.csv,561,17,ct_series_metadata.csv
+seg_metadata_public.csv,375,15,seg_metadata.csv
+ct_seg_match_table_public.csv,375,12,ct_seg_match_table.csv
+full_seg_conversion_status_public.csv,374,26,full_seg_conversion_status.csv
+full_pyradiomics_extraction_status_public.csv,350,7,full_pyradiomics_extraction_status.csv
+independent_seg_validation_public.csv,350,11,independent_seg_validation.csv
+patient_overlay_audit_public.csv,32,6,patient_overlay_audit.csv
