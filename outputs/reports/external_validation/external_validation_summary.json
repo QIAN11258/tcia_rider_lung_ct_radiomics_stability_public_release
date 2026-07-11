@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "manifest": {
+    "expected_series": 409,
+    "actual_series": 409,
+    "missing_series": [],
+    "unexpected_series": [],
+    "status": "PASS"
+  },
+  "dicom_files": 7192,
+  "ct_series": 31,
+  "seg_objects": 378,
+  "read_errors": 0,
+  "match_statuses": {
+    "MATCHED_EXACT_UID": 378
+  },
+  "validation_roles": {
+    "EXTERNAL_CLINICAL": 180,
+    "PHANTOM_STRESS_TEST": 108,
+    "PRIMARY_UID_OVERLAP_EXCLUDED": 90
+  },
+  "external_clinical_patients": 20,
+  "external_clinical_pairs": 180,
+  "conversion_statuses": {
+    "SUCCESS": 180
+  },
+  "independent_validation_statuses": {
+    "PASS": 180
+  },
+  "independent_exact_matches": 180,
+  "pydicom_seg_interoperability_statuses": {
+    "PASS": 126,
+    "FAILED": 51,
+    "DISCREPANT": 3
+  },
+  "inconsistent_declared_seg_spacing_objects": 54,
+  "collection_results": {
+    "LIDC-IDRI": {
+      "pairs": 90,
+      "conversion_success": 90,
+      "position_validation_pass": 90,
+      "position_validation_exact": 90,
+      "pydicom_seg_pass": 36,
+      "pydicom_seg_failed": 51,
+      "pydicom_seg_discrepant": 3,
+      "inconsistent_seg_spacing": 54,
+      "extraction_success": 90
+    },
+    "QIN LUNG CT": {
+      "pairs": 90,
+      "conversion_success": 90,
+      "position_validation_pass": 90,
+      "position_validation_exact": 90,
+      "pydicom_seg_pass": 90,
+      "pydicom_seg_failed": 0,
+      "pydicom_seg_discrepant": 0,
+      "inconsistent_seg_spacing": 0,
+      "extraction_success": 90
+    }
+  },
+  "extraction_statuses": {
+    "SUCCESS": 180
+  },
+  "long_matrix_rows": 19260
+}

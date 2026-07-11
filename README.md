@@ -1,58 +1,82 @@
-# TCIA RIDER-LUNG-CT Radiomics Stability
+# Auditable CT DICOM SEG and Radiomics Workflows on TCIA
 
-This repository contains code and non-identifying derived outputs for the manuscript:
+This repository contains code and non-identifying derived outputs for two related analyses of public lung CT data:
 
-**Reconstruction Setting-Dependent Stability of CT Radiomics Features in Non-Small Cell Lung Cancer: A Public TCIA RIDER-LUNG-CT Study**
+1. **Reconstruction Setting-Dependent Stability of CT Radiomics Features in Non-Small Cell Lung Cancer: A Public TCIA RIDER-LUNG-CT Study**
+2. **Cross-Collection Validation of an Auditable DICOM SEG-to-Radiomics Workflow in Public Lung CT Data**
 
-The project evaluates reconstruction setting-associated stability of original CT radiomics features in the public TCIA RIDER-LUNG-CT resource using audited CT-DICOM SEG matching, DICOM SEG conversion, PyRadiomics feature extraction, and feature stability analysis.
+The second analysis is a Technical Note focused on denominator preservation, source geometry, mask-placement validation, and DICOM SEG interoperability. Public data reuse is not treated as the contribution; the contribution is the auditable workflow and its observed failure handling.
 
-## Auditable DICOM SEG-to-Radiomics Workflow Technical Note
+## Technical Note Evidence
 
-This repository also contains path-sanitized workflow audit tables for a Technical Note on converting public CT DICOM and DICOM SEG data into radiomics-ready image-mask pairs. These tables support review of the preprocessing path without redistributing TCIA source DICOM, DICOM SEG, NIfTI, mask, or local workspace files.
+### Primary RIDER Cohort
 
-Workflow public tables:
+- 81,482 files after excluding operating-system metadata
+- 81,480 files with a `.dcm` extension
+- 81,105 CT DICOM files in 561 series
+- 375 readable DICOM SEG objects
+- 374 exact referenced-series matches and 1 ambiguous exclusion
+- 23 nonuniform source-spacing exclusions and 1 technical conversion failure
+- 350 successful conversions with exact pydicom-seg agreement
+- 350 successful PyRadiomics extractions with 107 original features each
+
+### External QIN-LungCT-Seg Validation
+
+- 409/409 manifest series present: 31 CT series and 378 SEG objects
+- 90 RIDER-overlap SEG objects excluded from external validation
+- 108 phantom SEG objects retained as a separate technical stratum
+- 180 clinical SEG objects from 20 non-overlapping QIN LUNG CT and LIDC-IDRI patients
+- 180/180 successful conversions and exact physical-position decoder matches
+- pydicom-seg interoperability: 126 pass, 51 failed, and 3 discrepant
+- 54 LIDC-IDRI SEG objects with declared z-spacing inconsistent with per-frame physical positions
+- 180/180 successful PyRadiomics extractions with 107 original features each
+
+The 180 external SEG objects are repeated algorithm outputs linked to 20 patients and are not 180 independent biological samples.
+
+## Data Availability
+
+The source CT images and DICOM SEG objects are publicly available from The Cancer Imaging Archive:
+
+- Data From RIDER Lung CT (Version 2): https://doi.org/10.7937/K9/TCIA.2015.U1X8A5NR
+- QIN-LungCT-Seg (Version 3): https://doi.org/10.7937/K9/TCIA.2015.1BUVFJR7
+
+This repository does not redistribute source DICOM, DICOM SEG, derived NIfTI images, or masks.
+
+## Reproducibility Files
+
+Primary workflow public tables:
 
 - `outputs/tables/workflow_public/ct_series_metadata_public.csv`
 - `outputs/tables/workflow_public/seg_metadata_public.csv`
 - `outputs/tables/workflow_public/ct_seg_match_table_public.csv`
 - `outputs/tables/workflow_public/full_seg_conversion_status_public.csv`
+- `outputs/tables/workflow_public/independent_seg_validation_public.csv`
 - `outputs/tables/workflow_public/full_pyradiomics_extraction_status_public.csv`
+- `outputs/tables/workflow_public/patient_overlay_audit_public.csv`
 - `outputs/tables/workflow_public/workflow_public_table_manifest.csv`
 
-The workflow Technical Note reports the local manifest as 81,483 total files, including 81,480 `.dcm` files. Local audit tables identified 81,105 CT DICOM files and 375 readable DICOM SEG files. CT-SEG matching identified 374 exact UID-matched pairs and 1 ambiguous pair; DICOM SEG conversion succeeded for 373 of 374 exact pairs; PyRadiomics extraction succeeded for all 373 converted pairs.
+External validation public tables and reports:
 
-## Data Availability
+- `outputs/tables/external_validation/`
+- `outputs/reports/external_validation/external_validation_report.md`
+- `outputs/reports/external_validation/external_validation_summary.json`
 
-The source CT images and DICOM SEG segmentations are publicly available from TCIA RIDER-LUNG-CT and associated resources cited in the manuscript. This repository does not redistribute source DICOM, DICOM SEG, NIfTI, or mask files.
+Technical Note figures and source data:
 
-This public release includes project-derived non-identifying outputs:
+- `outputs/figures/workflow_technical_note/`
 
-- analysis code in `scripts/`
-- regression tests in `tests/`
-- manuscript result tables in `outputs/tables/`
-- public radiomics feature tables with local paths and DICOM series identifiers removed
-- final figure PNG files in `outputs/figures/`
-- path-sanitized workflow audit tables in `outputs/tables/workflow_public/`
-- selected manuscript handoff notes in `manuscript_handoff/`
+Key validation code:
 
-Repository URL: https://github.com/QIAN11258/tcia_rider_lung_ct_radiomics_stability_public_release
-
-## Main Reproducibility Files
-
-- `outputs/tables/radiomics_analysis_wide_public.csv`
-- `outputs/tables/radiomics_analysis_long_public.csv`
-- `outputs/tables/supplementary_table_all_feature_stability.csv`
-- `outputs/tables/statistical_tests_patient_setting_median_friedman.csv`
-- `outputs/tables/table1_dataset_and_reconstruction_summary.csv`
-- `outputs/tables/table2_feature_stability_by_class.csv`
-- `outputs/tables/table3_top_stable_features.csv`
-- `outputs/tables/table4_top_unstable_features.csv`
+- `scripts/seg_conversion_validation.py`
+- `scripts/24_validate_seg_conversion_independent.py`
+- `scripts/qin_external_validation.py`
+- `scripts/25_run_qin_external_validation.py`
 
 ## Methods Summary
 
-Radiomics extraction used PyRadiomics 3.0.1 with the fixed parameter file `scripts/pyradiomics_params.yaml`. Only Original image features were extracted. The main settings included bin width 25, label 1, mask correction enabled, no intensity normalization, no explicit PyRadiomics resampling target, and Original image type only.
+The workflow requires exact ReferencedSeriesInstanceUID matching, audits source slice coordinates at a 0.01 mm numerical tolerance, excludes nonuniform source series without interpolation, checks image-mask size/spacing/origin/direction, and requires exact voxel-wise agreement with a designated separate decoder before radiomics extraction.
 
-Feature stability was summarized using ICC, CV, Spearman correlation, concordance correlation coefficient, and median absolute percent difference. Features were classified as highly stable when ICC >= 0.90 and CV < 10%, stable when ICC >= 0.75 and CV < 20%, and unstable otherwise.
+Radiomics extraction used PyRadiomics 3.0.1 with `scripts/pyradiomics_params.yaml`. Only Original image features were extracted. The fixed settings included bin width 25, label 1, mask correction enabled, no intensity normalization, no explicit PyRadiomics resampling target, and Original image type only.
 
 ## Re-running Tests
 
@@ -65,7 +89,7 @@ pip install -r requirements.txt
 python -m unittest discover -s tests -v
 ```
 
-The full image conversion and feature extraction workflow requires locally downloaded TCIA DICOM and DICOM SEG files. Those source files are not included in this repository.
+The full conversion and extraction workflow requires locally downloaded TCIA data. The regression tests do not require redistribution of those source files.
 
 ## Public Release Boundary
 
@@ -73,10 +97,9 @@ Excluded from this repository:
 
 - TCIA source DICOM and DICOM SEG files
 - derived NIfTI image and mask files
-- local virtual environments
-- submission cover letters, title pages, and files containing private submission metadata
-- local absolute filesystem paths
+- local virtual environments and absolute filesystem paths
+- submission letters, title pages, and private contact metadata
 
 ## Citation
 
-If using this repository, cite the associated manuscript when available and cite the TCIA RIDER-LUNG-CT source data according to TCIA requirements.
+If using this repository, cite the associated manuscript when available and cite both TCIA source datasets by their persistent DOI.

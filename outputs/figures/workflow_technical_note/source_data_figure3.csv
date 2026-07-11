@@ -1,0 +1,11 @@
+cohort,stage,count
+Primary RIDER,SEG objects,375
+Primary RIDER,Exact UID pairs,374
+Primary RIDER,Converted,350
+Primary RIDER,Exact validation,350
+Primary RIDER,Extracted,350
+External QIN/LIDC,SEG objects,180
+External QIN/LIDC,Exact UID pairs,180
+External QIN/LIDC,Converted,180
+External QIN/LIDC,Exact validation,180
+External QIN/LIDC,Extracted,180
