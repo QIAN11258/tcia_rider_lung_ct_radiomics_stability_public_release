@@ -25,6 +25,50 @@ FEATURE_PREFIX = "original_"
 ICC_MODEL_LABEL = "two-way mixed-effects absolute agreement, single measure"
 
 
+def audit_slice_spacing(
+    positions_mm: Sequence[float],
+    tolerance_mm: float = 0.01,
+) -> dict[str, float | int | str]:
+    positions = sorted(float(value) for value in positions_mm)
+    if len(positions) < 2:
+        return {
+            "position_count": len(positions),
+            "median_spacing_mm": math.nan,
+            "minimum_spacing_mm": math.nan,
+            "maximum_spacing_mm": math.nan,
+            "max_deviation_mm": math.nan,
+            "uniform": "NO",
+            "reason": "INSUFFICIENT_SLICE_POSITIONS",
+        }
+
+    differences = np.diff(np.asarray(positions, dtype=float))
+    median_spacing = float(np.median(differences))
+    max_deviation = float(np.max(np.abs(differences - median_spacing)))
+    uniform = median_spacing > 0 and max_deviation <= float(tolerance_mm)
+    return {
+        "position_count": len(positions),
+        "median_spacing_mm": median_spacing,
+        "minimum_spacing_mm": float(np.min(differences)),
+        "maximum_spacing_mm": float(np.max(differences)),
+        "max_deviation_mm": max_deviation,
+        "uniform": "YES" if uniform else "NO",
+        "reason": "" if uniform else "NONUNIFORM_OR_DUPLICATE_SLICE_POSITIONS",
+    }
+
+
+def slice_coordinate(image_position: Sequence[float], image_orientation: Sequence[float]) -> float:
+    if len(image_position) < 3 or len(image_orientation) < 6:
+        raise ValueError("Image position requires 3 values and orientation requires 6 values")
+    row = np.asarray(image_orientation[:3], dtype=float)
+    column = np.asarray(image_orientation[3:6], dtype=float)
+    normal = np.cross(row, column)
+    norm = float(np.linalg.norm(normal))
+    if norm <= 0:
+        raise ValueError("Image orientation row and column vectors do not define a slice normal")
+    normal /= norm
+    return float(np.dot(np.asarray(image_position[:3], dtype=float), normal))
+
+
 def standardize_slice_thickness(value: Any) -> str:
     return canonical_slice_thickness(value)
 

@@ -19,4 +19,6 @@ manuscript_draft/
 submission_package*/
 outputs/docx_render_check*/
 outputs/ai_check/
+outputs/ejr_revision/figures/*.svg
+outputs/ejr_revision/figures/*.tiff
 *.log

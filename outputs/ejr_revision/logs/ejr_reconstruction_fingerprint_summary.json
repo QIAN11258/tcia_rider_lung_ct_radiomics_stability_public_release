@@ -1,0 +1,42 @@
+{
+  "source_image_mask_pairs": 350,
+  "patients": 32,
+  "patient_setting_median_rows": 185,
+  "complete_six_setting_patients": 29,
+  "original_features": 107,
+  "features_significant_after_bh": 100,
+  "median_partial_eta_squared_setting": 0.40044937740974756,
+  "features_with_minimum_pairwise_spearman_below_0_75": 74,
+  "features_with_maximum_top_quartile_reclassification_above_20_percent": 82,
+  "median_feature_maximum_top_quartile_reclassification_rate": 0.27586206896551724,
+  "model_results": {
+    "six_settings_all_features": {
+      "balanced_accuracy": 0.7546579532814238,
+      "balanced_accuracy_ci_low": 0.689282507183908,
+      "balanced_accuracy_ci_high": 0.8187872230719319,
+      "macro_f1": 0.7550129515293449,
+      "within_patient_permutation_p_value": 0.001996007984031936
+    },
+    "six_settings_nonshape_features": {
+      "balanced_accuracy": 0.6671185576566555,
+      "balanced_accuracy_ci_low": 0.5834425403225806,
+      "balanced_accuracy_ci_high": 0.7513880488351253,
+      "macro_f1": 0.6622504459323804,
+      "within_patient_permutation_p_value": 0.001996007984031936
+    },
+    "kernel_all_features": {
+      "balanced_accuracy": 0.9621902758298271,
+      "balanced_accuracy_ci_low": 0.9193548387096775,
+      "balanced_accuracy_ci_high": 0.9946236559139785,
+      "macro_f1": 0.9621621621621622,
+      "within_patient_permutation_p_value": 0.001996007984031936
+    },
+    "slice_thickness_all_features": {
+      "balanced_accuracy": 0.8042669397508106,
+      "balanced_accuracy_ci_low": 0.7466271841397849,
+      "balanced_accuracy_ci_high": 0.8585832686512275,
+      "macro_f1": 0.8056954995779466,
+      "within_patient_permutation_p_value": 0.001996007984031936
+    }
+  }
+}

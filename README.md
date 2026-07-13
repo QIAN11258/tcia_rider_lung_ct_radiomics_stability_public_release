@@ -1,11 +1,25 @@
 # Auditable CT DICOM SEG and Radiomics Workflows on TCIA
 
-This repository contains code and non-identifying derived outputs for two related analyses of public lung CT data:
+This repository contains code and non-identifying derived outputs for three related analyses of public lung CT data:
 
-1. **Reconstruction Setting-Dependent Stability of CT Radiomics Features in Non-Small Cell Lung Cancer: A Public TCIA RIDER-LUNG-CT Study**
-2. **Cross-Collection Validation of an Auditable DICOM SEG-to-Radiomics Workflow in Public Lung CT Data**
+1. **CT reconstruction settings are identifiable from lung cancer radiomics: a patient-independent RIDER-LUNG-CT analysis**
+2. **Reconstruction Setting-Dependent Stability of CT Radiomics Features in Non-Small Cell Lung Cancer: A Public TCIA RIDER-LUNG-CT Study**
+3. **Cross-Collection Validation of an Auditable DICOM SEG-to-Radiomics Workflow in Public Lung CT Data**
 
-The second analysis is a Technical Note focused on denominator preservation, source geometry, mask-placement validation, and DICOM SEG interoperability. Public data reuse is not treated as the contribution; the contribution is the auditable workflow and its observed failure handling.
+The first analysis uses reconstruction setting as a patient-independent negative-control target and evaluates whether reconstruction changes patient ranking and hypothetical top-quartile feature strata. The third analysis is a Technical Note focused on denominator preservation, source geometry, mask-placement validation, and DICOM SEG interoperability. Public data reuse is not treated as the contribution; the contribution is the auditable workflow and its observed failure handling.
+
+## Reconstruction Fingerprint Analysis
+
+- 350 source-geometry-valid image-mask pairs from 32 patients
+- 185 patient-setting median rows; 29 patients with all six settings
+- 100/107 original PyRadiomics features associated with reconstruction after FDR correction
+- Six-setting leave-one-patient-out balanced accuracy: 0.755 (95% CI, 0.689-0.819)
+- Reconstruction-kernel balanced accuracy: 0.962 (95% CI, 0.919-0.995)
+- Six-setting non-shape balanced accuracy: 0.667 (95% CI, 0.583-0.751)
+- 74/107 features with minimum cross-setting patient-ranking rho below 0.75
+- 82/107 features with maximum top-quartile reclassification above 20%
+
+This is a technical-confounding analysis, not a clinical diagnostic or prognostic model. The top-quartile analysis is a hypothetical sensitivity operation, not a validated clinical threshold.
 
 ## Technical Note Evidence
 
@@ -65,12 +79,19 @@ Technical Note figures and source data:
 
 - `outputs/figures/workflow_technical_note/`
 
+Reconstruction fingerprint figures and source data:
+
+- `outputs/ejr_revision/figures/`
+- `outputs/ejr_revision/tables/`
+
 Key validation code:
 
 - `scripts/seg_conversion_validation.py`
 - `scripts/24_validate_seg_conversion_independent.py`
 - `scripts/qin_external_validation.py`
 - `scripts/25_run_qin_external_validation.py`
+- `scripts/28_ejr_reconstruction_fingerprint.py`
+- `scripts/29_ejr_study_flow.py`
 
 ## Methods Summary
 

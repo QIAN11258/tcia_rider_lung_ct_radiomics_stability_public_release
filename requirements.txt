@@ -9,3 +9,4 @@ pydicom-seg==0.4.1
 tcia-utils==3.3.4
 scipy==1.13.1
 matplotlib>=3.8
+scikit-learn==1.5.2
