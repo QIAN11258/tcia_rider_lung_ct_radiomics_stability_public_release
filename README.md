@@ -1,10 +1,11 @@
 # Auditable CT DICOM SEG and Radiomics Workflows on TCIA
 
-This repository contains code and non-identifying derived outputs for three related analyses of public lung CT data:
+This repository contains code and non-identifying derived outputs for four related analyses of public lung CT data:
 
 1. **CT reconstruction settings are identifiable from lung cancer radiomics: a patient-independent RIDER-LUNG-CT analysis**
 2. **Reconstruction Setting-Dependent Stability of CT Radiomics Features in Non-Small Cell Lung Cancer: A Public TCIA RIDER-LUNG-CT Study**
 3. **Cross-Collection Validation of an Auditable DICOM SEG-to-Radiomics Workflow in Public Lung CT Data**
+4. **Segmentation algorithm choice outweighs repeated execution in CT radiomics**
 
 The first analysis uses reconstruction setting as a patient-independent negative-control target and evaluates whether reconstruction changes patient ranking and hypothetical top-quartile feature strata. The third analysis is a Technical Note focused on denominator preservation, source geometry, mask-placement validation, and DICOM SEG interoperability. Public data reuse is not treated as the contribution; the contribution is the auditable workflow and its observed failure handling.
 
@@ -47,6 +48,17 @@ This is a technical-confounding analysis, not a clinical diagnostic or prognosti
 
 The 180 external SEG objects are repeated algorithm outputs linked to 20 patients and are not 180 independent biological samples.
 
+## Algorithm Choice Versus Repeat Execution
+
+- Balanced lesion-paired design: 20 clinical and 12 phantom lesions
+- Three source-labeled segmentation algorithms and three runs per algorithm
+- 180 clinical and 108 phantom masks; 107 original PyRadiomics features per mask
+- Clinical median algorithm variance fraction: 0.818 (lesion-bootstrap 95% CI, 0.796–0.839)
+- Phantom median algorithm variance fraction: 0.958 (95% CI, 0.954–0.961)
+- Algorithm-dominant features: 85/107 clinically and 105/107 in the phantom; no run-dominant features
+
+The inferential unit is the lesion, not the individual mask. The phantom cohort is a separate technical stress-test, not an external clinical validation cohort. The analysis does not assess contour accuracy or clinical biomarker validity.
+
 ## Data Availability
 
 The source CT images and DICOM SEG objects are publicly available from The Cancer Imaging Archive:
@@ -84,6 +96,10 @@ Reconstruction fingerprint figures and source data:
 - `outputs/ejr_revision/figures/`
 - `outputs/ejr_revision/tables/`
 
+Algorithm-versus-repeat analysis matrix, tables, reports, and figures:
+
+- `outputs/algorithm_vs_repeat_variance/`
+
 Key validation code:
 
 - `scripts/seg_conversion_validation.py`
@@ -92,6 +108,8 @@ Key validation code:
 - `scripts/25_run_qin_external_validation.py`
 - `scripts/28_ejr_reconstruction_fingerprint.py`
 - `scripts/29_ejr_study_flow.py`
+- `scripts/34_algorithm_vs_repeat_variance.py`
+- `scripts/35_ere_study_flow.py`
 
 ## Methods Summary
 
@@ -111,6 +129,14 @@ python -m unittest discover -s tests -v
 ```
 
 The full conversion and extraction workflow requires locally downloaded TCIA data. The regression tests do not require redistribution of those source files.
+
+The algorithm-versus-repeat statistics and figures can be regenerated directly from the public derived matrix:
+
+```bash
+python scripts/34_algorithm_vs_repeat_variance.py \
+  --analysis-input outputs/algorithm_vs_repeat_variance/tables/radiomics_algorithm_run_long.csv
+python scripts/35_ere_study_flow.py
+```
 
 ## Public Release Boundary
 

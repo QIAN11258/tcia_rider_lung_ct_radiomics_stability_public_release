@@ -1,0 +1,19 @@
+{
+  "clinical_lesions": 20,
+  "clinical_masks": 180,
+  "phantom_lesions": 12,
+  "phantom_masks": 108,
+  "algorithms": [
+    "alg01",
+    "alg02",
+    "alg03"
+  ],
+  "runs": [
+    "run1",
+    "run2",
+    "run3"
+  ],
+  "original_features": 107,
+  "bootstrap_resamples": 2000,
+  "unit_of_inference": "lesion"
+}

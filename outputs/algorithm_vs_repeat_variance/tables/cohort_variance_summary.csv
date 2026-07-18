@@ -1,0 +1,3 @@
+cohort,feature_count,median_algorithm_component_share,iqr_low,iqr_high,algorithm_dominant_features,run_dominant_features,indeterminate_features,features_fdr_below_005
+clinical,107,0.8175118894116021,0.7471631829591145,0.8833904743393161,85,0,22,107
+phantom,107,0.9578389705294736,0.943611837366271,0.965627128795667,105,0,2,107

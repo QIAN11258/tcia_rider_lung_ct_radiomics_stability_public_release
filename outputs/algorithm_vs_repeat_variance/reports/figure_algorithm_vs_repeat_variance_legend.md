@@ -1,0 +1,7 @@
+# Figure 2 legend
+
+**Figure 2 | Algorithm identity contributes more than repeat runs to within-lesion CT radiomic variation.**
+
+**a,** Feature-level algorithm variance fractions for the 107 original PyRadiomics features in the 20-lesion clinical cohort and the 12-lesion phantom cohort. A value above 0.50 denotes a larger estimated algorithm-related than run-related variance component. Boxes show the median and interquartile range; points are individual features. Labels below the x axis give lesion-bootstrap 95% confidence intervals for the cohort median (2,000 resamples). **b,** Clinical feature-family medians and interquartile ranges. **c,** Cross-cohort comparison of feature-level fractions; point color denotes feature family, and the dashed line is identity. The phantom cohort confirmed aggregate algorithm dominance, but feature-level rank concordance was modest (Spearman ρ=0.14).
+
+The unit of inference was the lesion: every lesion had three source-labeled algorithms (alg01–03), each run three times. For every feature within every lesion, algorithm-related variation was calculated from the three algorithm-specific run means and run-related variation from the residual differences among runs within algorithm. Clinical and phantom cohorts were analyzed separately. All 20 clinical and 12 phantom lesion matrices were complete (3 × 3 outputs, 107 features per output). Source data: `feature_variance_components.csv` and `feature_family_variance_summary.csv`.

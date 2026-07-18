@@ -1,0 +1,3 @@
+source_collection,n_lesions,feature_count,median_algorithm_component_share,iqr_low,iqr_high,algorithm_dominant_features,run_dominant_features,indeterminate_features,features_fdr_below_005
+LIDC-IDRI,10,107,0.7193574014203823,0.6123590135507254,0.8473507019720294,32,0,75,107
+QIN LUNG CT,10,107,0.9085189178690829,0.8625404436457289,0.9352988296453375,97,0,10,107

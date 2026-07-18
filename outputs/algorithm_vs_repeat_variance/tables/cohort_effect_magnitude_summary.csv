@@ -1,0 +1,3 @@
+cohort,feature_count,median_between_algorithm_difference_percent,median_within_algorithm_run_difference_percent,median_between_to_within_ratio,features_with_larger_algorithm_difference,features_with_larger_run_difference
+clinical,107,25.588886222480788,3.08643691967783,8.114667232690005,106,0
+phantom,107,11.388775899773796,0.36014208131058795,26.216046050190883,98,0
