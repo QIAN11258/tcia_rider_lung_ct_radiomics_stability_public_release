@@ -1,0 +1,5 @@
+source_collection,n_lesions,icc_threshold,median_repeat_only_icc,median_cross_algorithm_icc,repeat_only_pass_count,cross_algorithm_pass_count,false_pass_count
+LIDC-IDRI,10,0.75,0.9821108055908522,0.8737754219277721,107,88,19
+LIDC-IDRI,10,0.9,0.9821108055908522,0.8737754219277721,89,47,42
+QIN LUNG CT,10,0.75,0.9641433036021012,0.5616129287969706,106,40,66
+QIN LUNG CT,10,0.9,0.9641433036021012,0.5616129287969706,72,21,51

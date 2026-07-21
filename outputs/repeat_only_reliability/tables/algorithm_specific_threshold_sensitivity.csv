@@ -1,0 +1,13 @@
+cohort,algorithm,icc_threshold,fixed_algorithm_pass_count,cross_algorithm_pass_count,false_pass_count,false_pass_percent_of_fixed_algorithm_passes
+clinical,alg01,0.75,107,89,18,16.822429906542055
+clinical,alg02,0.75,96,89,14,14.583333333333334
+clinical,alg03,0.75,105,89,17,16.19047619047619
+clinical,alg01,0.9,98,51,47,47.95918367346939
+clinical,alg02,0.9,80,51,31,38.75
+clinical,alg03,0.9,95,51,44,46.31578947368421
+phantom,alg01,0.75,107,37,70,65.42056074766356
+phantom,alg02,0.75,102,37,65,63.72549019607843
+phantom,alg03,0.75,105,37,68,64.76190476190476
+phantom,alg01,0.9,106,29,77,72.64150943396227
+phantom,alg02,0.9,95,29,66,69.47368421052632
+phantom,alg03,0.9,96,29,67,69.79166666666667

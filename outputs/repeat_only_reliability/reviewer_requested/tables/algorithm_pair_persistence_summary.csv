@@ -1,0 +1,5 @@
+cohort,icc_threshold,full_three_algorithm_discordant_count,features_discordant_in_any_pair,features_discordant_in_at_least_two_pairs,features_discordant_in_all_three_pairs,full_discordant_remaining_in_any_pair,full_discordant_remaining_in_at_least_two_pairs,full_discordant_remaining_in_all_three_pairs
+clinical,0.75,18,27,17,5,16,14,5
+clinical,0.9,42,59,33,17,42,32,17
+phantom,0.75,70,73,70,17,70,68,17
+phantom,0.9,78,82,74,50,77,69,50

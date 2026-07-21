@@ -1,0 +1,3 @@
+icc_threshold,true_positive,false_positive,false_negative,true_negative,phantom_screen_sensitivity_percent,phantom_screen_positive_predictive_value_percent,overall_agreement_percent,cohen_kappa
+0.75,34,3,55,15,38.20224719101124,91.89189189189189,45.794392523364486,0.10005800464037123
+0.9,20,9,31,47,39.21568627450981,68.96551724137932,62.616822429906534,0.23598714744734012

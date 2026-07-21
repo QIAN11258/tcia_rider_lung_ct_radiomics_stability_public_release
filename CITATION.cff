@@ -8,7 +8,7 @@ authors:
     orcid: "https://orcid.org/0009-0007-0791-9211"
 date-released: "2026-07-11"
 repository-code: "https://github.com/QIAN11258/tcia_rider_lung_ct_radiomics_stability_public_release"
-abstract: "Code and non-identifying derived outputs for audited DICOM SEG conversion, decoder validation, interoperability assessment, radiomics extraction, and lesion-paired algorithm-versus-repeat variance analysis in public TCIA lung CT data."
+abstract: "Code and non-identifying derived outputs for audited DICOM SEG conversion, decoder validation, interoperability assessment, radiomics extraction, lesion-paired algorithm-versus-repeat variance analysis, and repeat-only versus cross-algorithm reliability validation in public TCIA lung CT data."
 keywords:
   - CT radiomics
   - RIDER-LUNG-CT

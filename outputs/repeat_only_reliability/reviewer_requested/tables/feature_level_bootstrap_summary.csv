@@ -1,0 +1,5 @@
+cohort,icc_threshold,point_discordant_count,stable_discordant_count_80,stable_discordant_count_95,point_discordant_count_below_80,median_bootstrap_discordant_probability_among_point_discordant,minimum_bootstrap_discordant_probability_among_point_discordant,maximum_bootstrap_discordant_probability_among_point_discordant
+clinical,0.75,18,9,3,9,0.81025,0.574,0.98
+clinical,0.9,42,21,11,21,0.7969999999999999,0.4425,0.995
+phantom,0.75,70,65,60,5,0.997,0.5305,1.0
+phantom,0.9,78,68,54,10,0.99475,0.5925,1.0

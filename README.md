@@ -1,11 +1,12 @@
 # Auditable CT DICOM SEG and Radiomics Workflows on TCIA
 
-This repository contains code and non-identifying derived outputs for four related analyses of public lung CT data:
+This repository contains code and non-identifying derived outputs for five related analyses of public lung CT data:
 
 1. **CT reconstruction settings are identifiable from lung cancer radiomics: a patient-independent RIDER-LUNG-CT analysis**
 2. **Reconstruction Setting-Dependent Stability of CT Radiomics Features in Non-Small Cell Lung Cancer: A Public TCIA RIDER-LUNG-CT Study**
 3. **Cross-Collection Validation of an Auditable DICOM SEG-to-Radiomics Workflow in Public Lung CT Data**
 4. **Segmentation algorithm choice outweighs repeated execution in CT radiomics**
+5. **Repeat-only validation overestimates CT radiomic reliability across segmentation algorithms**
 
 The first analysis uses reconstruction setting as a patient-independent negative-control target and evaluates whether reconstruction changes patient ranking and hypothetical top-quartile feature strata. The third analysis is a Technical Note focused on denominator preservation, source geometry, mask-placement validation, and DICOM SEG interoperability. Public data reuse is not treated as the contribution; the contribution is the auditable workflow and its observed failure handling.
 
@@ -59,6 +60,17 @@ The 180 external SEG objects are repeated algorithm outputs linked to 20 patient
 
 The inferential unit is the lesion, not the individual mask. The phantom cohort is a separate technical stress-test, not an external clinical validation cohort. The analysis does not assess contour accuracy or clinical biomarker validity.
 
+## Repeat-only Reliability Validation
+
+- Clinical feature-median repeat-only ICC: 0.983; cross-algorithm ICC: 0.898
+- At ICC >= 0.75, 18/107 features passed repeat-only testing but failed cross-algorithm testing; 9 retained this classification in at least 80% and 3 in at least 95% of lesion-bootstrap resamples
+- At ICC >= 0.90, the corresponding counts were 42/107, 21, and 11
+- No leave-one-algorithm-out comparison eliminated threshold discordance (9-25 features at 0.75; 33-43 at 0.90)
+- Phantom-to-clinical rank transfer was metric-dependent: Spearman rho was 0.646 for repeat-only ICC, 0.499 for cross-algorithm ICC, 0.299 for the reliability gap, and 0.135 for the prespecified algorithm-component share
+- Direct phantom screening of clinical cross-algorithm reliability had 38.2%-39.2% sensitivity and Cohen kappa of 0.10-0.24 across the evaluated ICC thresholds
+
+These estimates are cohort-, algorithm-, and threshold-dependent. They support adding cross-algorithm perturbations to radiomics robustness validation; they do not identify an inaccurate segmentation algorithm or establish clinical biomarker validity.
+
 ## Data Availability
 
 The source CT images and DICOM SEG objects are publicly available from The Cancer Imaging Archive:
@@ -100,6 +112,10 @@ Algorithm-versus-repeat analysis matrix, tables, reports, and figures:
 
 - `outputs/algorithm_vs_repeat_variance/`
 
+Repeat-only reliability analysis, reviewer-requested sensitivity tables, validation reports, and figures:
+
+- `outputs/repeat_only_reliability/`
+
 Key validation code:
 
 - `scripts/seg_conversion_validation.py`
@@ -110,6 +126,9 @@ Key validation code:
 - `scripts/29_ejr_study_flow.py`
 - `scripts/34_algorithm_vs_repeat_variance.py`
 - `scripts/35_ere_study_flow.py`
+- `scripts/40_repeat_only_reliability.py`
+- `scripts/41_repeat_only_reliability_figures.py`
+- `scripts/44_reviewer_requested_sensitivity_analyses.py`
 
 ## Methods Summary
 
@@ -136,6 +155,14 @@ The algorithm-versus-repeat statistics and figures can be regenerated directly f
 python scripts/34_algorithm_vs_repeat_variance.py \
   --analysis-input outputs/algorithm_vs_repeat_variance/tables/radiomics_algorithm_run_long.csv
 python scripts/35_ere_study_flow.py
+```
+
+The repeat-only reliability results, feature-level bootstrap classifications, complete phantom-clinical correlations, algorithm-exclusion analyses, and revised figures can be regenerated from the same public matrix:
+
+```bash
+python scripts/40_repeat_only_reliability.py
+python scripts/44_reviewer_requested_sensitivity_analyses.py
+python scripts/41_repeat_only_reliability_figures.py
 ```
 
 ## Public Release Boundary

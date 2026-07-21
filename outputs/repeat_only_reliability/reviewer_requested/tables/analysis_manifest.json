@@ -1,0 +1,47 @@
+{
+  "analysis": "reviewer_requested_sensitivity_analyses",
+  "version": "v1",
+  "input": "outputs/algorithm_vs_repeat_variance/tables/radiomics_algorithm_run_long.csv",
+  "input_sha256": "ce6d2288dd5cb63ac33be1d23a5e64949dffdf1a1d56f91c9af3dca4d9a9f9dc",
+  "feature_count": 107,
+  "clinical_lesion_count": 20,
+  "phantom_lesion_count": 12,
+  "bootstrap_resamples": 2000,
+  "bootstrap_unit": "lesion",
+  "bootstrap_seeds": {
+    "clinical": 2026072101,
+    "phantom": 2026072102
+  },
+  "icc_thresholds": [
+    0.75,
+    0.9
+  ],
+  "stable_discordance_probabilities": [
+    0.8,
+    0.95
+  ],
+  "correlation_metrics": [
+    "repeat_only_icc_median",
+    "cross_algorithm_icc",
+    "reliability_overestimation",
+    "algorithm_component_share"
+  ],
+  "primary_transfer_metric": "algorithm_component_share",
+  "multiple_comparison_method": "Benjamini-Hochberg across four disclosed correlations",
+  "algorithm_exclusion_design": "all three retained two-algorithm pairs; each excludes one observed algorithm",
+  "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "python_executable": "python",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "scipy": "1.13.1",
+  "outputs": [
+    "algorithm_pair_discordance_persistence.csv",
+    "algorithm_pair_exclusion_summary.csv",
+    "algorithm_pair_feature_classification.csv",
+    "algorithm_pair_persistence_summary.csv",
+    "clinical_phantom_complete_correlations.csv",
+    "feature_level_bootstrap_classification.csv",
+    "feature_level_bootstrap_summary.csv"
+  ]
+}

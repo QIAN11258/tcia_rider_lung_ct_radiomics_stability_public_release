@@ -136,7 +136,7 @@ def add_arrow(
     ax.add_patch(arrow)
 
 
-def build_figure(counts: dict[str, int]):
+def build_figure(counts: dict[str, int], *, reliability_focus: bool = False):
     """Build the two-branch study-flow figure."""
     mpl.rcParams.update(
         {
@@ -163,6 +163,26 @@ def build_figure(counts: dict[str, int]):
         color=INK,
     )
 
+    clinical_inference = (
+        "Primary reliability screen\n"
+        "Fixed-algorithm repeat ICC vs cross-algorithm ICC\n"
+        "Threshold-discordant passes at ICC ≥ 0.75 and ≥ 0.90"
+        if reliability_focus
+        else
+        "Primary inference\n"
+        "Lesion-paired variance decomposition\n"
+        f"{counts['clinical_lesions']} lesions as bootstrap units ({counts['bootstrap']:,} resamples)"
+    )
+    phantom_inference = (
+        "Technical stress-test and transfer\n"
+        "Identical reliability screen\n"
+        "Clinical–phantom rank and threshold transfer"
+        if reliability_focus
+        else
+        "Separate technical stress-test\n"
+        "Identical variance decomposition\n"
+        f"{counts['phantom_lesions']} lesions as bootstrap units ({counts['bootstrap']:,} resamples)"
+    )
     add_box(
         ax,
         0.24,
@@ -255,9 +275,7 @@ def build_figure(counts: dict[str, int]):
         0.085,
         0.34,
         0.12,
-        "Primary inference\n"
-        "Lesion-paired variance decomposition\n"
-        f"{counts['clinical_lesions']} lesions as bootstrap units ({counts['bootstrap']:,} resamples)",
+        clinical_inference,
         facecolor=CLINICAL_LIGHT,
         edgecolor=CLINICAL,
         fontsize=6.8,
@@ -269,9 +287,7 @@ def build_figure(counts: dict[str, int]):
         0.085,
         0.34,
         0.12,
-        "Separate technical stress-test\n"
-        "Identical variance decomposition\n"
-        f"{counts['phantom_lesions']} lesions as bootstrap units ({counts['bootstrap']:,} resamples)",
+        phantom_inference,
         facecolor=PHANTOM_LIGHT,
         edgecolor=PHANTOM,
         fontsize=6.8,
@@ -281,7 +297,12 @@ def build_figure(counts: dict[str, int]):
     ax.text(
         0.5,
         0.022,
-        "Cohorts analyzed separately  |  between-lesion biological variation removed  |  masks never treated as independent samples",
+        (
+            "Cohorts analyzed separately  |  lesions were bootstrap units  |  masks were never treated as independent samples"
+            if reliability_focus
+            else
+            "Cohorts analyzed separately  |  between-lesion biological variation removed  |  masks never treated as independent samples"
+        ),
         transform=ax.transAxes,
         ha="center",
         va="center",

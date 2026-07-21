@@ -1,0 +1,23 @@
+{
+  "input": "outputs/algorithm_vs_repeat_variance/tables/radiomics_algorithm_run_long.csv",
+  "feature_count": 107,
+  "algorithms": [
+    "alg01",
+    "alg02",
+    "alg03"
+  ],
+  "runs": [
+    "run1",
+    "run2",
+    "run3"
+  ],
+  "thresholds": [
+    0.75,
+    0.9
+  ],
+  "bootstrap_resamples": 2000,
+  "bootstrap_unit": "lesion",
+  "repeat_only_estimand": "median of three algorithm-specific ICC(A,1) values across runs",
+  "cross_algorithm_estimand": "ICC(A,1) across three algorithm-specific run means",
+  "sensitivity_estimand": "ICC(A,1) across all nine algorithm-run conditions"
+}

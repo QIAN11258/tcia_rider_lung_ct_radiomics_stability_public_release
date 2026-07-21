@@ -1,0 +1,5 @@
+metric,analysis_role,feature_count,spearman_rho,two_sided_p_value,lesion_bootstrap_ci_low,lesion_bootstrap_ci_high,bootstrap_valid_resamples,bootstrap_probability_rho_above_zero,bh_fdr_q_value_across_four_metrics
+repeat_only_icc_median,exploratory_complete_disclosure,107,0.6460222722405007,5.736925202268058e-14,0.37219923219740425,0.720003913729754,2000,1.0,2.294770080907223e-13
+cross_algorithm_icc,exploratory_complete_disclosure,107,0.4993987426266046,4.358834259091911e-08,0.2191289104474075,0.713392811277962,2000,0.997,8.717668518183822e-08
+reliability_overestimation,exploratory_complete_disclosure,107,0.2990752169909285,0.0017524004722723108,0.03032886326018387,0.6230791188276625,2000,0.9815,0.0023365339630297475
+algorithm_component_share,primary_prespecified_transfer_metric,107,0.13513195791453594,0.16520643338075344,-0.2721161341956979,0.3939239194344767,1997,0.6599899849774662,0.16520643338075344
